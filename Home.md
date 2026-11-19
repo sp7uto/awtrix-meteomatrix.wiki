@@ -1,43 +1,44 @@
+<!-- managed-by: meteomatrix-wiki-sync -->
+
 # MeteoMatrix
-
-**Weather · Air Quality · Pollen · Sun & Moon**
-
-**MeteoMatrix** is a weather and environmental dashboard for **AWTRIX NG / Ulanzi TC001**, featuring colorful pixel-art icons, astronomical animations and configurable location settings.
 
 ![MeteoMatrix](https://raw.githubusercontent.com/sp7uto/awtrix-meteomatrix/main/docs/images/hero-meteomatrix.png)
 
-## 🌍 Choose your language / Wybierz język
+**Weather · Air Quality · Pollen · Sun & Moon**
 
-### 🇵🇱 Polski
+A colorful weather and environment dashboard for **AWTRIX NG / Ulanzi TC001** with animated pixel art, customizable location and Polish/English labels.
 
-- [[Instalacja](https://github.com/sp7uto/awtrix-meteomatrix/blob/main/docs/INSTALL_PL.md)](https://github.com/sp7uto/awtrix-meteomatrix/blob/main/docs/INSTALL_PL.md)
-- [[Dokumentacja](https://github.com/sp7uto/awtrix-meteomatrix/blob/main/docs/PL.md)](https://github.com/sp7uto/awtrix-meteomatrix/blob/main/docs/PL.md)
-- [[Pobierz najnowsze wydanie](https://github.com/sp7uto/awtrix-meteomatrix/releases)](https://github.com/sp7uto/awtrix-meteomatrix/releases)
+**[Download v1.0.0-rc1](https://github.com/sp7uto/awtrix-meteomatrix/releases/tag/v1.0.0-rc1)** · **[Release v1.0.0-rc1](https://github.com/sp7uto/awtrix-meteomatrix/releases/tag/v1.0.0-rc1)** · **[Source code](https://github.com/sp7uto/awtrix-meteomatrix)**
 
-### 🇬🇧 English
+## 🇵🇱 Dokumentacja po polsku
 
-- [[Installation](https://github.com/sp7uto/awtrix-meteomatrix/blob/main/docs/INSTALL_EN.md)](https://github.com/sp7uto/awtrix-meteomatrix/blob/main/docs/INSTALL_EN.md)
-- [[Documentation](https://github.com/sp7uto/awtrix-meteomatrix/blob/main/docs/EN.md)](https://github.com/sp7uto/awtrix-meteomatrix/blob/main/docs/EN.md)
-- [[Download latest release](https://github.com/sp7uto/awtrix-meteomatrix/releases)](https://github.com/sp7uto/awtrix-meteomatrix/releases)
+- [[Wprowadzenie|PL-Wprowadzenie]]
+- [[Instalacja|PL-Instalacja]]
+- [[Konfiguracja|PL-Konfiguracja]]
+- [[Pogoda|PL-Pogoda]]
+- [[Jakość powietrza i pyłki|PL-Jakosc-powietrza-i-pylki]]
+- [[Słońce i Księżyc|PL-Slonce-i-Ksiezyc]]
+- [[Rozwiązywanie problemów|PL-Pomoc]]
 
-## Features
+## 🇬🇧 English documentation
 
-- 26 weather and environmental screens
-- Temperature, precipitation, wind and atmospheric pressure
-- European Air Quality Index, PM2.5 and PM10
-- Seasonal pollen information
-- Animated sunrise, sunset, moonrise and moonset
-- Current lunar phase
-- Original colorful 8×8 pixel-art icons
-- Configurable geographic coordinates and timezone
-- Polish and English display labels
+- [[Introduction|EN-Introduction]]
+- [[Installation|EN-Installation]]
+- [[Configuration|EN-Configuration]]
+- [[Weather|EN-Weather]]
+- [[Air quality and pollen|EN-Air-quality-and-pollen]]
+- [[Sun and Moon|EN-Sun-and-Moon]]
+- [[Troubleshooting|EN-Troubleshooting]]
 
-## Latest release
+## At a glance
 
-**[[MeteoMatrix v1.0.0-rc1](https://github.com/sp7uto/awtrix-meteomatrix/releases/tag/v1.0.0-rc1)](https://github.com/sp7uto/awtrix-meteomatrix/releases/tag/v1.0.0-rc1)**
+- **26** weather and environmental screens
+- Temperature, rain, snow, wind, pressure and cloud cover
+- European air quality index, PM2.5, PM10 and seasonal pollen
+- Animated sunrise, sunset, moonrise, moonset and lunar phase
+- Original 8×8 pixel-art graphics
+- Coordinates, timezone and PL/EN labels
 
-[[Download MeteoMatrix.ax](https://github.com/sp7uto/awtrix-meteomatrix/releases/download/v1.0.0-rc1/MeteoMatrix.ax)](https://github.com/sp7uto/awtrix-meteomatrix/releases/download/v1.0.0-rc1/MeteoMatrix.ax)
+![Feature overview](https://raw.githubusercontent.com/sp7uto/awtrix-meteomatrix/main/docs/images/features-grid.svg)
 
----
-
-[[GitHub repository](https://github.com/sp7uto/awtrix-meteomatrix)](https://github.com/sp7uto/awtrix-meteomatrix) · [[Releases](https://github.com/sp7uto/awtrix-meteomatrix/releases)](https://github.com/sp7uto/awtrix-meteomatrix/releases) · [[Report an issue](https://github.com/sp7uto/awtrix-meteomatrix/issues)](https://github.com/sp7uto/awtrix-meteomatrix/issues)
+MeteoMatrix is based on the verified **SieradzMeteo v1.6**. The current public release is **v1.0.0-rc1** (prerelease).
